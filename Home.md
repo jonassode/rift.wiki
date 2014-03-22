@@ -18,6 +18,10 @@ Welcome to the strat wiki!
 * Light sources
 * Move a ranger, each step costs 1 AP
 * End Turn, get new AP's
+* Uses libraries
+ * javascript-matrix
+ * javascript-pathfinding
+ * javascript-lineofsight
 
 ## Stage 2
 
