@@ -7,9 +7,13 @@ Welcome to the strat wiki!
 * Matrix 
 * Randomized map
  * Blocks
+ * Half blocking objects, bushes?
+ * Half high objects
  * 4-5 rangers
  * 10 infections
+ * Random light sources 
 * Vision added for the team
+ * Vision is calculated by 
 * Shift between the rangers
 * Light sources
 * Move a ranger, each step costs 1 AP
