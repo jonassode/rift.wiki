@@ -1,6 +1,6 @@
 Welcome to the strat wiki!
 
-.h1 Prototype
+# Prototype
 
 .h2 Stage 1
 Matrix 
