@@ -13,7 +13,10 @@ Welcome to the strat wiki!
  * 10 infections
  * Random light sources 
 * Vision added for the team
- * Vision is calculated by 
+ * Vision is calculated for each ranger
+ * Vision goes minus 0.5 for each square
+ * Light only gives minus 0.1
+ * Each Ranger gives light for 4 squares 
 * Shift between the rangers
 * Light sources
 * Move a ranger, each step costs 1 AP
