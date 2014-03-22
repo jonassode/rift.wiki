@@ -12,16 +12,15 @@ Welcome to the strat wiki!
 * Vision added for the team
 * Shift between the rangers
 * Light sources
-* Move a ranger
-* Shoot infections
-* End Turn
+* Move a ranger, each step costs 1 AP
+* End Turn, get new AP's
 
 ## Stage 2
 
 * Grenades
 * Infections move around
 * Infections shoot you
-
+* Shoot infections
 
 ## Stage 3
 
