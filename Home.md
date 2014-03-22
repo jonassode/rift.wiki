@@ -6,7 +6,9 @@ Welcome to the strat wiki!
 
 * Matrix 
 * Randomized map
-* Team of 4-5 rangers
+** Blocks
+** 4-5 rangers
+** 10 infections
 * Vision added for the team
 * Shift between the rangers
 * Light sources
