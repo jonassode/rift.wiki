@@ -1,40 +1,48 @@
 Welcome to the strat wiki!
 
+# Inspirations
+
+* UFO: Enemy Unknown
+* 
+
 # Prototype
 
-## Stage 1
+## In progress
 
-* Matrix 
 * Randomized map
  * Blocks
- * Half blocking objects, bushes?
  * Half high objects
- * 4-5 rangers
- * 10 infections
- * Random light sources 
+ * 4 rangers
+* Exchange robots with rangers
 * Vision added for the team
  * Vision is calculated for each ranger
+* Shift between the rangers
+* Move a ranger, each step costs 1 AP
+* End Turn, get new AP's
+* Refactor file names
+* Document files
+
+## Upcoming
+
+* Light sources
+ * Random light sources 
+  * Burning stuff
+  * Light posts
  * Vision goes minus 0.5 for each square
  * Light only gives minus 0.1
  * Each Ranger gives light for 4 squares 
-* Shift between the rangers
-* Light sources
-* Move a ranger, each step costs 1 AP
-* End Turn, get new AP's
-* Uses libraries
- * javascript-matrix
- * javascript-pathfinding
- * javascript-lineofsight
 
-## Stage 2
+* Duck 
+ * Costs AP to duck and rise
+ * improves your aim
+ * improves your coverage
+ * 
 
+* 10 Rifters
 * Grenades
-* Infections move around
-* Infections shoot you
-* Shoot infections
-
-## Stage 3
-
-* jaws lib
+* Rifters move around
+* Rifters shoot you
+* Shoot Rifters
 * little men who move around, shoot lazer
-* infecttions move around, shoot slime
+* Rifters move around, shoot 
+* Half blocking objects, bushes?
