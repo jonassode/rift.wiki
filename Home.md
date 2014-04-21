@@ -5,6 +5,7 @@ Welcome to the strat wiki!
 * UFO: Enemy Unknown
 * Jagged Alliance
 * Laser Squad
+* Rouge-likes
 
 # Prototype
 
