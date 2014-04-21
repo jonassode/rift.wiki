@@ -90,6 +90,14 @@ Welcome to the strat wiki!
 * Grenades
  * Each ranger have 2 - 3 grenades
  * Grenades do area damage
+ * Regular Grenade
+  * Area damage 4
+ * Fire grenade
+  * Can set stuff on fire :)
+ * Flash grenade
+  * Let there be light!
+ * Cluster grenade
+  * Shot of spikes in random directions
 
 * Houses
  * Walls 
@@ -125,7 +133,11 @@ Welcome to the strat wiki!
  * Save AP and activate counter fire
  * Automatically fires when enemy comes into view
 
-* Big base mission
+* Different biomes
+ * Different types of maps that can be generated
+ * First letter of the seed note the biome used
+
+* Big base biome
  * Large base filled with enemies
  * 2+ hours to complete
- * How will this work with the seed generator?
+
