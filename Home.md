@@ -89,6 +89,11 @@ Welcome to the strat wiki!
  * Each ranger have 2 - 3 grenades
  * Grenades do area damage
 
+* Houses
+ * Walls 
+ * Doors
+ * Windows ( can see through but not walk trough )
+
 * Destructible Terrain
  * Grenades can destroy objects
 
