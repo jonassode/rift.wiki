@@ -101,3 +101,5 @@ Welcome to the strat wiki!
  * Tiles with burning cars and other stuff
 
 * Half blocking objects, bushes?
+
+* Maps that are bigger than the view-screen
