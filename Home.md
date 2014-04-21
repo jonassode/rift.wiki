@@ -116,4 +116,6 @@ Welcome to the strat wiki!
  * Automatically fires when enemy comes into view
 
 * Big base mission
- * 
+ * Large base filled with enemies
+ * 2+ hours to complete
+ * How will this work with the seed generator?
