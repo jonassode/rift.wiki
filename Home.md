@@ -110,6 +110,9 @@ Welcome to the strat wiki!
   * Stuns Rifters
   * Cheap/Light 
 
+* Medipack
+ * Heal your fellow rangers
+
 * Houses
  * Walls 
  * Doors
