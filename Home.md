@@ -104,6 +104,8 @@ Welcome to the strat wiki!
   * Let there be light!
  * Cluster grenade
   * Shot of spikes in random directions
+ * Smoke Grenade
+  * Makes it hard for Rifters to see you 
 
 * Houses
  * Walls 
