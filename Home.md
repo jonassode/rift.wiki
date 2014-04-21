@@ -8,33 +8,39 @@ Welcome to the strat wiki!
 
 # Prototype
 
-## In progress
+## Basics
 
-* Randomized map
- * Blocks
- * Half high objects
 * Give Ranger 10 Ap
-* Show information for that ranger
- * Each ranger should have a name
+ * Clicking End turn refreshes AP
 * Move a ranger
- * Click a button to see all the steps where ranger can move
- * Add walk-jobs on all those boxes
- * Clicking a walk-job will move the ranger and reduce the number of AP
- * Each move have 
-* Party
- * 4 rangers
- * Clicking a ranger should change the information screen for that ragner
-* Exchange robots with rangers
-* Vision added for the team
- * Vision is calculated for each ranger
-* Shift between the rangers
-* End Turn, get new AP's
+ * Each moved square cost ap
+
 * Re-factor file names
 * Document files
 * Move diagonally
  * Calculate steps diagonally 
+* Party
+ * 4 rangers
+ * Show which ranger is active
+ * Clicking a ranger should change the information screen for that ranger
+ * Click a ranger to select him
+ * Shift between the rangers with TAB
+ * Show information for that ranger
+  * Each ranger should have a name
+ * Vision added for the team
+  * Vision is calculated for each ranger and added together
 
 ## Upcoming
+
+* Better move interface
+ * Click a button to see all the steps where ranger can move
+  * Show ap cost for move
+  * Add walk-jobs on all those boxes
+  * Clicking a walk-job will move the ranger and reduce the number of AP
+
+* Extend map
+ * Half high objects ( can see over, but not walk through )
+ * Other terrain which costs more ap
 
 * Rifters
  * 5-10 Random Rifters
