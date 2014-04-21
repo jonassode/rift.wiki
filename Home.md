@@ -74,4 +74,13 @@ Welcome to the strat wiki!
  * Each Ranger gives light for 4 squares 
 
 * Grenades
+ * Each ranger have 2 - 3 grenades
+ * Grenades do area damage
+
+* Destructible Terrain
+ * Grenades can destroy objects
+
+* Burning Cars
+ * Tiles with burning cars and other stuff
+
 * Half blocking objects, bushes?
