@@ -64,6 +64,7 @@ Welcome to the strat wiki!
  * A ranger/rifter/civilian have a direction which they look
  * Line of sight
  * Animations needs to be updated
+ * Turning direction costs ap
 
 * Missing and hitting something else
  * If you miss your shot there is a % chance that you hit some other square in the vicinity
