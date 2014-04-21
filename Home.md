@@ -3,7 +3,7 @@ Welcome to the strat wiki!
 # Inspirations
 
 * UFO: Enemy Unknown
-* 
+* Jagged Alliance
 
 # Prototype
 
@@ -24,6 +24,47 @@ Welcome to the strat wiki!
 
 ## Upcoming
 
+* Rifters
+ * 5-10 Random Rifters
+ * Rifters move around
+ * Rifters shoot you
+ * Shoot Rifters
+
+* You can win a game, by killing the rifters
+
+* Duck 
+ * Costs AP to duck and rise
+ * improves your aim
+ * improves your coverage
+
+* Cover
+ * Ducking behind a half hiding object/bush should give you cover
+
+* Different type of shoot
+ * Aiming ( 1 shoot, higher aim % )
+ * Burst ( 3 shoots, lower aim % )
+ * Different Animations
+
+* Ranger Names
+ * All rangers have random names
+
+* Direction
+ * A ranger/rifter/civilian have a direction which they look
+ * Line of sight
+ * Animations needs to be updated
+
+* Missing and hitting something else
+ * If you miss your shot there is a % chance that you hit some other square in the vicinity
+ * Friendly Fire, kill civilian
+
+* Motion Detector
+ * Costs AP to use
+ * Shows you the general direction of a Rifter, or civilian
+
+* Civilian
+ * Civilians move around
+ * Rifters can kill civilians
+
 * Light sources
  * Random light sources 
   * Burning stuff
@@ -32,17 +73,5 @@ Welcome to the strat wiki!
  * Light only gives minus 0.1
  * Each Ranger gives light for 4 squares 
 
-* Duck 
- * Costs AP to duck and rise
- * improves your aim
- * improves your coverage
- * 
-
-* 10 Rifters
 * Grenades
-* Rifters move around
-* Rifters shoot you
-* Shoot Rifters
-* little men who move around, shoot lazer
-* Rifters move around, shoot 
 * Half blocking objects, bushes?
