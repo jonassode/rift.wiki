@@ -10,6 +10,8 @@ Welcome to the strat wiki!
 
 ## Basics
 
+* Clear up, clean up old buttons
+
 * Give Ranger 10 Ap
  * Clicking End turn refreshes AP
 * Move a ranger
@@ -31,6 +33,8 @@ Welcome to the strat wiki!
   * Vision is calculated for each ranger and added together
 
 ## Upcoming
+
+* Invest and see if I can use game.js for information screen, dialogues, buttons
 
 * Better move interface
  * Click a button to see all the steps where ranger can move
