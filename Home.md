@@ -14,6 +14,8 @@ Welcome to the strat wiki!
 
 * Clear up, clean up old buttons
 
+* Arrow keys for walking
+
 * Give Ranger 10 Ap
  * Clicking End turn refreshes AP
 * Move a ranger
