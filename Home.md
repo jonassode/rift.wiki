@@ -105,7 +105,10 @@ Welcome to the strat wiki!
  * Cluster grenade
   * Shot of spikes in random directions
  * Smoke Grenade
-  * Makes it hard for Rifters to see you 
+  * Makes it hard for Rifters to see you
+ * Stun Grenade
+  * Stuns Rifters
+  * Cheap/Light 
 
 * Houses
  * Walls 
