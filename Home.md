@@ -12,15 +12,19 @@ Welcome to the strat wiki!
 * Randomized map
  * Blocks
  * Half high objects
+* Move a ranger, each step costs 1 AP
+ * Click a button to see all the steps where ranger can move
+* Party
  * 4 rangers
 * Exchange robots with rangers
 * Vision added for the team
  * Vision is calculated for each ranger
 * Shift between the rangers
-* Move a ranger, each step costs 1 AP
 * End Turn, get new AP's
-* Refactor file names
+* Re-factor file names
 * Document files
+* Move diagonally
+ * Calculate steps diagonally 
 
 ## Upcoming
 
