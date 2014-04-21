@@ -6,6 +6,7 @@ Welcome to the strat wiki!
 * Jagged Alliance
 * Laser Squad
 * Rouge-likes
+* Xenonauts
 
 # Prototype
 
