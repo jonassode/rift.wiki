@@ -107,6 +107,16 @@ Welcome to the strat wiki!
 * Burning Cars
  * Tiles with burning cars and other stuff
 
+* Progressive view
+ * View gets dimmer and dimmer
+
+* Different weapons
+ * Rifles, guns
+ * Ranges
+ * Different animations
+ * Different damage
+ * Different aim
+
 * Half blocking objects, bushes?
 
 * Maps that are bigger than the view-screen
