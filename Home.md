@@ -3,6 +3,7 @@ Welcome to the strat wiki!
 # Inspirations
 
 * UFO: Enemy Unknown
+* X-COM: Terror from the Deep
 * Jagged Alliance
 * Laser Squad
 * Rouge-likes
@@ -162,4 +163,3 @@ Welcome to the strat wiki!
 * Big base biome
  * Large base filled with enemies
  * 2+ hours to complete
-
