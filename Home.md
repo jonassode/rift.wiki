@@ -156,10 +156,13 @@ Welcome to the strat wiki!
  * Save AP and activate counter fire
  * Automatically fires when enemy comes into view
 
-* Different biomes
+* Different biomes/map types
  * Different types of maps that can be generated
  * First letter of the seed note the biome used
-
-* Big base biome
- * Large base filled with enemies
- * 2+ hours to complete
+ * Typical Australian map types
+  * Mines
+  * Beaches
+  * Farms
+  * The Bush
+  * Rural towns
+  * Enemy base 
