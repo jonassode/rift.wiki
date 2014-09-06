@@ -11,7 +11,7 @@ Welcome to the strat wiki!
 
 # Story
 
-Part 1. [[Welcome to D.R.R]]
+Part 1. [[Welcome Letter to New Recruits]]
 
 # Prototype
 
