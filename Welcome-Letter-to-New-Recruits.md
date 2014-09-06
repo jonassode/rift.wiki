@@ -10,7 +10,7 @@ Over Colby’s history, RGA members have been able have a sizeable impact. It wa
 
 Another way to get involved is to join a committee that appeals to your particular interests. Some committees include the [[Arctics]] Survival Committee, the Admissions and Artillery Aid Committee, the Athletic Advisory Committee, and the [[Robotics]] Affairs Committee. Descriptions of the committees are available online and will be advertised more broadly in the coming weeks. We will be announcing when applications for these committees are available; everyone is eligible to apply for all the committees.
 
-If your schedule is already looking to full, we hope that you keep up with what the RGA is doing this year by reading your dorm newsletters and reading articles about us in the Echo. Our formal meetings schedule will be posted online and they are always open to the public. We hope to see you there!
+If your schedule is already looking to full, we hope that you keep up with what the RGA is doing this year by reading your dorm newsletters and reading articles about us in the [[Echo]]. Our formal meetings schedule will be posted online and they are always open to the public. We hope to see you there!
 
 You have so much to look forward to in the next four years and we couldn’t be more excited for you. Enjoy your orientation and we look forward to meeting you!
 
