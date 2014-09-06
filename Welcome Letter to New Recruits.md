@@ -1,4 +1,4 @@
-Dear New Officer Commanding Recruit,
+Dear New Commanding Officer Recruit,
 
 On behalf of the [[Department of Rift Related Incidents]] (DRRI), we’d like to welcome you to [[Colby Training Center]] (CTC)!
 
