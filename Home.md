@@ -2,13 +2,13 @@
 
 Welcome to Rift. Rift is a turn based party tactics/strategy game inspired by games like x-com and xcom
 
-# Story
+## Story
 
 Part 1. [[Welcome Letter to New Recruits]]
 
-# Prototype
+## Prototype
 
-## Basics
+### Basics
 
 * Clear up, clean up old buttons
 
@@ -34,13 +34,13 @@ Part 1. [[Welcome Letter to New Recruits]]
  * Vision added for the team
   * Vision is calculated for each ranger and added together
 
-### Progress
+#### Progress
 
 * [[alpha1]] ( In progress )
 * [[alpha2]]
 * [[alpha1]]
 
-## Upcoming
+### Upcoming
 
 * Invest and see if I can use game.js for information screen, dialogues, buttons
 
@@ -170,10 +170,11 @@ Part 1. [[Welcome Letter to New Recruits]]
   * Rural towns
   * Enemy base 
 
-# Inspirations
+## Inspiration
 
 * UFO: Enemy Unknown
 * X-COM: Terror from the Deep
+* XCOM: Enemy Unknown
 * Jagged Alliance
 * Laser Squad
 * Rouge-likes
