@@ -9,6 +9,10 @@ Welcome to the strat wiki!
 * Rouge-likes
 * Xenonauts
 
+# Story
+
+Part 1. [[Welcome to D.R.R]]
+
 # Prototype
 
 ## Basics
