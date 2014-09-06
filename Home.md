@@ -38,7 +38,7 @@ Part 1. [[Welcome Letter to New Recruits]]
 
 * [[alpha1]] ( In progress )
 * [[alpha2]]
-* [[alpha1]]
+* [[alpha3]]
 
 ### Upcoming
 
