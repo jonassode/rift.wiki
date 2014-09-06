@@ -1,13 +1,6 @@
-Welcome to the strat wiki!
+# Welcome to the Rift wiki!
 
-# Inspirations
-
-* UFO: Enemy Unknown
-* X-COM: Terror from the Deep
-* Jagged Alliance
-* Laser Squad
-* Rouge-likes
-* Xenonauts
+Welcome to Rift. Rift is a turn based party tactics/strategy game inspired by games like x-com and xcom
 
 # Story
 
@@ -40,6 +33,12 @@ Part 1. [[Welcome Letter to New Recruits]]
   * Each ranger should have a name
  * Vision added for the team
   * Vision is calculated for each ranger and added together
+
+### Progress
+
+* [[alpha1]] ( In progress )
+* [[alpha2]]
+* [[alpha1]]
 
 ## Upcoming
 
@@ -170,3 +169,12 @@ Part 1. [[Welcome Letter to New Recruits]]
   * The Bush
   * Rural towns
   * Enemy base 
+
+# Inspirations
+
+* UFO: Enemy Unknown
+* X-COM: Terror from the Deep
+* Jagged Alliance
+* Laser Squad
+* Rouge-likes
+* Xenonauts
