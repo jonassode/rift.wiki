@@ -36,9 +36,9 @@ Part 1. [[Welcome Letter to New Recruits]]
 
 #### Progress
 
-* [[alpha1]] ( In progress )
-* [[alpha2]]
-* [[alpha3]]
+* [[Phase 1]] ( In progress )
+* [[Phase 2]]
+* [[Phase 3]]
 
 ### Upcoming
 
