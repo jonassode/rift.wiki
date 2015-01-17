@@ -6,34 +6,6 @@ Welcome to Rift. Rift is a turn based party tactics/strategy game inspired by ga
 
 Part 1. [[Welcome Letter to New Recruits]]
 
-## Prototype
-
-### Basics
-
-* Clear up, clean up old buttons
-
-* Arrow keys for walking
-
-* Give Ranger 10 Ap
- * Clicking End turn refreshes AP
-* Move a ranger
- * Each moved square cost ap
-
-* Re-factor file names
-* Document files
-* Move diagonally
- * Calculate steps diagonally 
-* Party
- * 4 rangers
- * Show which ranger is active
- * Clicking a ranger should change the information screen for that ranger
- * Click a ranger to select him
- * Shift between the rangers with TAB
- * Show information for that ranger
-  * Each ranger should have a name
- * Vision added for the team
-  * Vision is calculated for each ranger and added together
-
 #### Progress
 
 * [[Phase 1]] ( In progress )
